@@ -10,9 +10,9 @@ Er zijn diverse alternatieven voor pimatic, zoals Domoticz en nog veel meer.
 
 Nu gaan we de sender en de receiver via de Arduino nano aan de Raspberry pi koppelen.
 
-Zet je pi uit: `sudo poweroff`
-
-Verbind de nano via USB met je pi. Verbind de zender/ontvanger als volgt aan de nano:
+- Zet je pi uit: `sudo poweroff`
+- Verbind de nano via USB met je pi. 
+- Verbind de zender/ontvanger als volgt aan de nano:
 
 **Ontvanger** (het brede blokje met 8 pinnen)
 * GND op pin 29 GND
@@ -26,7 +26,8 @@ Verbind de nano via USB met je pi. Verbind de zender/ontvanger als volgt aan de 
 
 ![](https://static.tweakers.net/ext/f/nUqJZOx8svYBvTBEum6jdEqa/full.png)
 
-Zet je pi weer aan. Check welk adres je nano heeft gekregen:
+- Zet je pi weer aan. 
+- Check welk adres je nano heeft gekregen:
 `cd /dev 
 ls -l ttyUSB? ` 
 
