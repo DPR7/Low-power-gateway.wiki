@@ -9,7 +9,6 @@ Er zijn diverse alternatieven voor pimatic, zoals Domoticz en nog veel meer.
 *** Stap 3: Arduino nano koppelen
 
 Nu gaan we de sender en de receiver via de Arduino nano aan de Raspberry pi koppelen.
-Zet je pi uit: #+BEGIN_QUOTE
-sudo poweroff
-#+END_QUOTE
+Zet je pi uit: sudo poweroff
+
  
