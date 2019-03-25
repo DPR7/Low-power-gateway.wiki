@@ -15,14 +15,14 @@ Nu gaan we de sender en de receiver via de Arduino nano aan de Raspberry pi kopp
 - Verbind de zender/ontvanger als volgt aan de nano:
 
 **Ontvanger** (het brede blokje met 8 pinnen)
-* GND op pin 29 GND
-* DATA op pin 5 D2
-* VCC op pin 27 +5V
+1. GND op pin 29 GND
+2. DATA op pin 5 D2
+3. VCC op pin 27 +5V
 
 **Zender** (het smalle blokje met 4 pinnen)
-* VCC op pin 27 +5V
-* DATA op pin 7 D4
-* GND op png 29 GND
+1. VCC op pin 27 +5V
+2. DATA op pin 7 D4
+3. GND op png 29 GND
 
 ![](https://static.tweakers.net/ext/f/nUqJZOx8svYBvTBEum6jdEqa/full.png)
 
