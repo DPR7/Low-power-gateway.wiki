@@ -31,7 +31,7 @@ Nu gaan we de sender en de receiver via de Arduino nano aan de Raspberry pi kopp
 `cd /dev 
 ls -l ttyUSB? ` 
 
-Waarschijnlijk krijg je als antwoord ttyUSB0
+Waarschijnlijk krijg je als antwoord : ttyUSB0
 
 
 
