@@ -24,7 +24,7 @@ Nu gaan we de sender en de receiver via de Arduino nano aan de Raspberry pi kopp
 2. DATA op pin 7 D4
 3. GND op png 29 GND
 
-![](https://static.tweakers.net/ext/f/nUqJZOx8svYBvTBEum6jdEqa/full.png)
+![De Arduino nano koppelen](https://static.tweakers.net/ext/f/nUqJZOx8svYBvTBEum6jdEqa/full.png)
 
 - Zet je pi weer aan. 
 - Check welk adres je nano heeft gekregen:
