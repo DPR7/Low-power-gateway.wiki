@@ -1,3 +1,5 @@
+## Door K-Jay op woensdag 30 december 2015
+
 _Al langere tijd was ik van plan om mijn Raspberry Pi te gebruiken om mijn KlikAanKlikUit-ontvangers mee te bedienen._
 _Een leuk knutselproject voor donkere avonden dat meteen wat bruikbare home automation oplevert._
 _Wat wil een mens nog meer._
