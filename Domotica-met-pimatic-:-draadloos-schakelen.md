@@ -19,3 +19,20 @@ Verbind de nano via USB met je pi. Verbind de zender/ontvanger als volgt aan de 
 * DATA op pin 5 D2
 * VCC op pin 27 +5V
 
+**Zender** (het smalle blokje met 4 pinnen)
+* VCC op pin 27 +5V
+* DATA op pin 7 D4
+* GND op png 29 GND
+
+![](https://static.tweakers.net/ext/f/nUqJZOx8svYBvTBEum6jdEqa/full.png)
+
+Zet je pi weer aan. Check welk adres je nano heeft gekregen:
+`cd /dev 
+ls -l ttyUSB? ` 
+
+Waarschijnlijk krijg je als antwoord ttyUSB0
+
+
+
+
+
