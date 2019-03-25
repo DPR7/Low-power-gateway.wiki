@@ -1,0 +1,9 @@
+/In mijn allereerste post op dit blog legde ik uit hoe je verlichting kan schakelen met pimatic. /
+/Tot op de de dag van vandaag werkt dat prima bij mij, maar er zijn wel nadelen:/
+
+1. De draadloze communicatie is niet beveiligd, wordt soms verstoord en kent geen ontvangstbevestiging
+1. Je moet je wandschakelaar vervangen voor een KaKu-exemplaar
+1. Beperkte reikwijdte van het signaal
+
+/In deze blogpost ga ik uitleggen hoe je verlichting kan schakelen zonder deze nadelen. Dus:/
+
