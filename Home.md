@@ -1,3 +1,3 @@
 Low power gateway for Adafruit's IO
 
-This is a gateway routine for the LP nodes that I'm going to make.. See github.com/DPR7/low_power_sensor/wiki/Wiki
+This is a gateway routine for the LP nodes that I'm going to make.. See [Wiki](github.com/DPR7/low_power_sensor/wiki/Wiki)
