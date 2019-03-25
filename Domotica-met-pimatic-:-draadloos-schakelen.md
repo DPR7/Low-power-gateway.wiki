@@ -9,6 +9,17 @@ Er zijn diverse alternatieven voor pimatic, zoals Domoticz en nog veel meer.
 ### Stap 3: Arduino nano koppelen
 
 Nu gaan we de sender en de receiver via de Arduino nano aan de Raspberry pi koppelen.
+
 Zet je pi uit: `sudo poweroff`
+
+Verbind de nano via USB met je pi. Verbind de zender/ontvanger als volgt aan de nano:
+
+**Ontvanger **(het brede blokje met 8 pinnen)
+* GND op pin 29 GND
+* DATA op pin 5 D2
+* VCC op pin 27 +5V
+ 
+
+
 
  
