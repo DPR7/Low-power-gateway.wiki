@@ -35,7 +35,9 @@ ls -l ttyUSB? `
 
 Waarschijnlijk krijg je als antwoord : ttyUSB0
 
-### Bron : [Bron](https://k-jay.tweakblogs.net/blog/12485/domotica-met-pimatic-deel-1-draadloos-schakelen)
+### Bron : ###
+
+[Link ](https://k-jay.tweakblogs.net/blog/12485/domotica-met-pimatic-deel-1-draadloos-schakelen)
 
 
 
