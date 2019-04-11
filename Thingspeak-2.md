@@ -6,14 +6,14 @@ Aanmelden bij Thingspeak
 * Open het bericht en druk op **Verify your email**
                `A MathWorks page opens and should show a green message`
 * Ga terug naar Chrome en de **Thingspeak** site
-* Druk op > F5
+* Druk op  _F5_
 * Druk **Sign in**
 * Vul je _email_ gegevens in
 * Druk op **Next**
 * Enter je password
 * Druk op **Login**
 
- `Een groen _bericht_ komt nu te voorschijn`
+ `Een groen bericht komt nu te voorschijn`
 
 * Druk op **OK**
 * Druk op **Agree to therms**
