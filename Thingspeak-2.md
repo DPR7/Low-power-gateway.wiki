@@ -3,8 +3,9 @@ Aanmelden bij Thingspeak
 ### Het doorzetten van een Thingspeak account
 
 * Ga naar je _Outlook_ program en wacht op een mail
-* Open het bericht en druk op **Verify your email**
-               `A MathWorks page opens and should show a green message`
+* Open het bericht en druk op **Verify your email** .
+
+`A MathWorks page opens and should show a green message`
 * Ga terug naar _Chrome_ en de **Thingspeak** site
 * Druk op  _F5_
 * Druk **Sign in**
