@@ -8,9 +8,9 @@ Aanmelden bij Thingspeak
 * Ga terug naar Chrome en de **Thingspeak** site
 * Druk op  _F5_
 * Druk **Sign in**
-* Vul je _email_ gegevens in
+* Vul je **email** gegevens in
 * Druk op **Next**
-* Enter je password
+* Enter je `wachtwoord`
 * Druk op **Login**
 
  `Een groen bericht komt nu te voorschijn`
