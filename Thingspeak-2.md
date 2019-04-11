@@ -1,4 +1,6 @@
 Aanmelden bij Thingspeak
+***
+
 
 ### Het doorzetten van een Thingspeak account
 
