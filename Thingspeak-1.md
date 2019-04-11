@@ -1,5 +1,7 @@
 Aanmelden bij Thingspeak
 
+***
+
 ### Het opzetten van een Thingspeak account
 
 Open een notepad om je gebruikers data te copieren
@@ -19,6 +21,8 @@ Open een notepad om je gebruikers data te copieren
 
 * Druk op **Continue**
 
+1. Er mag niks rood blijven
+***
 
 
 
