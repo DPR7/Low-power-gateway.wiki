@@ -13,8 +13,7 @@ Aanmelden bij Thingspeak
 * Enter je password
 * Druk op **Login**
 
-
-1. Een groen **bericht** komt nu `voorschijn`
+ `Een groen _bericht_ komt nu te voorschijn`
 
 * Druk op **OK**
 * Druk op **Agree to therms**
