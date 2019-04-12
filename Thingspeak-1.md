@@ -21,7 +21,7 @@ Open een notepad om je gebruikers data te copieren
 
 * Druk op **Continue**
 
-1. Er mag niks rood blijven
+ > Er mag niks rood blijven
 ***
 
 
