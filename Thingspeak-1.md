@@ -5,7 +5,7 @@ Aanmelden bij Thingspeak
 ### Het opzetten van een Thingspeak account
 
 Open een notepad om je gebruikers data te copieren
-                             ` Dos promd and enter notepad `
+                             ` Dos prompd and enter notepad `
 
 * Browse met Chrome naar Thingspeak.com
 * Druk op **Sign up** aan de rechterkant
