@@ -30,8 +30,7 @@ Nu gaan we de sender en de receiver via de Arduino nano aan de Raspberry pi kopp
 
 - Zet je pi weer aan. 
 - Check welk adres je nano heeft gekregen:
-`cd /dev 
-ls -l ttyUSB? ` 
+`cd /dev ' en ' ls -l ttyUSB? ` 
 
 Waarschijnlijk krijg je als antwoord : ttyUSB0
 
