@@ -10,7 +10,7 @@ Er zijn diverse alternatieven voor pimatic, zoals Domoticz en nog veel meer.
 
 ### Stap 3: Arduino nano koppelen
 
-Nu gaan we de sender en de receiver via de Arduino nano aan de Raspberry pi koppelen.
+Nu gaan we de zender en de receiver via de Arduino nano aan de Raspberry pi koppelen.
 
 - Zet je pi uit: `sudo poweroff`
 - Verbind de nano via USB met je pi. 
@@ -35,8 +35,4 @@ Waarschijnlijk krijg je als antwoord : ttyUSB0
 
 ### Bron :
 [Hyperlink](https://k-jay.tweakblogs.net/blog/12485/domotica-met-pimatic-deel-1-draadloos-schakelen)
-
-
-
-
 
